@@ -21,17 +21,13 @@ exp1_boolean_min.vcd	VCD waveform dump generated during simulation
 
 ## Verilog Program
 
-
+module fun ( input wire A, input wire B, output wire F ); assign F = (~A) | B ; // F = A' + B endmodule
 
 ## TestBench Program
 
+<img width="956" height="323" alt="Screenshot 2026-12-03 141331" src="https://github.com/user-attachments/assets/71662890-4d88-407a-abf2-6ad7c9c492f6" />
 
-
-
-
-
-
-    
+   
 ## Truth Table
  
 <img width="795" height="311" alt="image" src="https://github.com/user-attachments/assets/dd4ba5b9-016b-4ae5-a693-f309c60c4c0e" />
@@ -85,6 +81,7 @@ and successfully implemented using Verilog HDL.
 
 ## OUTPUT
 
+<img width="972" height="475" alt="Screenshot 2026-12-03 141024" src="https://github.com/user-attachments/assets/998fb371-5108-446a-9a89-c6057e9870e3" />
 
 
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis.
